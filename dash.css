@@ -1,0 +1,57 @@
+
+body {
+    background-color: black;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+}
+
+h2 {
+    background-color: blue;
+    text-align: center;
+}
+
+#layout {
+    display: grid;
+    grid-template-columns: repeat(6,8vw);
+    grid-template-rows: repeat(6, 10vw);
+    width: 50vw;
+    
+    
+}
+
+button {
+    color:aliceblue;
+    background-color: black;
+    
+}
+
+
+button:active{
+    color:blueviolet;
+    background-color: blue;
+}
+
+
+#numberInput {
+    text-align: center;
+    height: 10vh;
+    cursor: progress;
+    width: 50vw;
+    background-color: black;
+    color: blue;
+    font-size: large;
+    border-radius: 50px;
+    
+}
+
+@media screen and (width:500){
+    #layout {
+    display: grid;
+    grid-template-columns: repeat(6,20px);
+    grid-template-rows: repeat(6,20px);
+    
+}
+}

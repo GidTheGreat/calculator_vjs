@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+	<head>
+	<meta name='viewport'content="width=300, initial-scale=1" >
+	<title>calculator</title>
+	<link rel="stylesheet" type="text/css" href="dash.css?v1.2">
+	</head>
+
+	<body>
+		<h1 id="app name">Calculator</h1>
+		<input id="numberInput" type="text" placeholder="type a number" 
+		oninput="verifyInput(this)">
+		<h2 id="view" style="display: none;"></h2>
+		
+		<div id="layout">
+			<button id="seven">7</button>
+			<button id="eight">8</button>
+			<button id="nine">9</button>
+			<button id="div">/</button>
+			<button id="undo">undo</button>
+			<button id="clear" style="background-color: red;">clear</button>
+
+			<button id="four">4</button>
+			<button id="five">5</button>
+			<button id="six">6</button>
+			<button id="mult">x</button>
+			<button id="opening_bracket">(</button>
+			<button id="closing_bracket">)</button>
+			
+			<button id="one">1</button>
+			<button id="two">2</button>
+			<button id="three">3</button>
+			<button id="sub">-</button>
+			<button id="square">x<sup>2</sup></button>
+			<button id="root">root </button>
+
+			<button id="zero">0</button>
+			<button id="dot">.</button>
+			<button id="perc">%</button>
+			<button id="add">+</button>
+			<button id="equals" style="background-color: blue;">=</button>
+
+
+		</div>
+		
+	</body>
+	<script src="dash.js?v1.2"></script>
+
+</html>
