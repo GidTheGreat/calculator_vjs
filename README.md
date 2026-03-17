@@ -1,4 +1,4 @@
-# Accumulators ⚡
+# Calculator ⚡
 A simple calculator.
 
 
